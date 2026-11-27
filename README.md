@@ -56,7 +56,7 @@ cp -r zendesk-ai-agents-dialogo-para-procedimento/skills/migrar-dialogo-para-pro
 
 ### Claude (claude.ai / Cowork)
 
-Compacte a pasta `skills/migrar-dialogo-para-procedimento-ai-agents-zendesk` em `.zip` e envie em **Configurações → Capacidades → Skills**.
+Baixe o arquivo `migrar-dialogo-para-procedimento-ai-agents-zendesk.zip` da [última release](https://github.com/athossouza/zendesk-ai-agents-dialogo-para-procedimento/releases/latest) e envie em **Configurações → Capacidades → Skills**.
 
 ## Como usar
 
@@ -96,7 +96,7 @@ Não. É um projeto independente da comunidade, baseado em uma migração real.
 ## Autor
 
 **Athos Alves de Souza** — Arquiteto Técnico Zendesk AI e CX  
-[consultor.cx](https://consultor.cx) · [LinkedIn](https://www.linkedin.com/in/athossouza) · [YouTube](https://www.youtube.com/@athossouza)
+[consultor.cx](https://consultor.cx) · [LinkedIn](https://www.linkedin.com/in/athossouza) · [YouTube](https://www.youtube.com/@ATVEZATechnology)
 
 Consultoria e mentoria em Zendesk: governança, automação e IA para reduzir custo operacional e aumentar retenção.
 
